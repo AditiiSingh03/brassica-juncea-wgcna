@@ -1,0 +1,12 @@
+# data and large outputs are not tracked
+*.sra
+*.fastq
+*.fastq.gz
+*.fa.gz
+*.bam
+*.tar
+*.zip
+salmon_idx/
+tmp_reads/
+.ipynb_checkpoints/
+__pycache__/
